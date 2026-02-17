@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+
+  /* Calming Pastel Palette - Light Mode */
+  --background: 260 30% 98%;      /* Very soft lavender-white */
+  --foreground: 260 20% 25%;      /* Dark muted purple-grey */
+  
+  --card: 0 0% 100%;
+  --card-foreground: 260 20% 25%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 260 20% 25%;
+  
+  --primary: 262 60% 65%;         /* Soft lavender purple */
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 180 30% 94%;       /* Minty white */
+  --secondary-foreground: 180 40% 30%;
+  
+  --muted: 260 20% 94%;
+  --muted-foreground: 260 10% 55%;
+  
+  --accent: 330 60% 94%;          /* Soft pink accent background */
+  --accent-foreground: 330 50% 45%;
+  
+  --destructive: 0 70% 60%;       /* Soft red */
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 260 20% 90%;
+  --input: 260 20% 90%;
+  --ring: 262 60% 65%;
+  
+  --radius: 1rem;
+}
+
+.dark {
+  /* Calming Deep Palette - Dark Mode */
+  --background: 260 25% 12%;      /* Deep plum-slate */
+  --foreground: 260 20% 90%;      /* Soft white */
+  
+  --card: 260 25% 15%;
+  --card-foreground: 260 20% 90%;
+  
+  --popover: 260 25% 15%;
+  --popover-foreground: 260 20% 90%;
+  
+  --primary: 262 60% 70%;         /* Lighter lavender for dark mode */
+  --primary-foreground: 260 30% 15%;
+  
+  --secondary: 260 20% 20%;
+  --secondary-foreground: 260 20% 90%;
+  
+  --muted: 260 20% 20%;
+  --muted-foreground: 260 15% 70%;
+  
+  --accent: 260 20% 25%;
+  --accent-foreground: 260 20% 90%;
+  
+  --destructive: 0 60% 50%;
+  --destructive-foreground: 0 0% 98%;
+  
+  --border: 260 20% 25%;
+  --input: 260 20% 25%;
+  --ring: 262 60% 70%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-semibold tracking-tight;
+  }
+}
+
+/* Custom Scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/20 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-muted-foreground/40;
+}

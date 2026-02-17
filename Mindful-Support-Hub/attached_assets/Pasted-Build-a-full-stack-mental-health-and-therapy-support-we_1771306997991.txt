@@ -1,0 +1,108 @@
+Build a full-stack mental health and therapy support web app with premium UI/UX and productivity features.
+🎯 App Goal
+Create a web-based therapy assistant app that helps users manage mood, routines, habits, thoughts, and therapy exercises. The app should feel modern, minimal, calming, and professional—similar to apps like Daylio, Moodflow, or Finch, but with improved UX, personalization, and reminders.
+🧠 CORE FEATURES
+1️⃣ User Authentication
+Email/password login & signup
+Google login (optional)
+Secure user profiles stored in database
+2️⃣ Mood Tracker
+Daily mood check-in (happy, sad, anxious, tired, etc.)
+Emoji or color-based mood selector
+Optional notes for each mood entry
+Mood history timeline
+Mood analytics chart (weekly/monthly trends)
+3️⃣ Daily Routine & Habit Tracker
+Users can create daily routines (morning, afternoon, night)
+Habit checklist (drink water, meditate, exercise, sleep)
+Progress streak tracking
+Visual progress dashboard
+4️⃣ Weekly Planner
+Weekly schedule planner with editable tasks
+Drag-and-drop tasks (optional)
+Priority labels (low, medium, high)
+Calendar view
+5️⃣ CBT Thought Journal (Therapy Feature)
+Thought record form with fields:
+Situation
+Automatic thought
+Emotion (intensity %)
+Evidence for/against
+Balanced thought
+Save and view past CBT entries
+Printable or downloadable journal
+6️⃣ Self-Care & Therapy Tools
+Breathing exercise timer
+Grounding exercise guide
+Affirmations generator
+Guided self-reflection prompts
+7️⃣ Smart Reminders (IMPORTANT)
+Daily mood check reminder
+Habit reminders (custom time)
+Weekly reflection reminder
+Push notifications or email reminders
+Users can customize reminder times
+🎨 UI / UX DESIGN REQUIREMENTS
+Style
+Minimal, modern, calming therapy-style design
+Soft gradients, pastel or neutral colors
+Dark mode and light mode toggle
+Large readable typography
+Clean dashboard cards
+UX Improvements Over Existing Apps
+No cluttered menus
+Simple onboarding with step-by-step setup
+One dashboard for all features
+Visual progress summaries
+Fast navigation with sidebar
+Accessibility-friendly (big buttons, clear text)
+📊 DASHBOARD
+Main dashboard should show:
+Today’s mood
+Habit completion progress
+Weekly mood graph
+Upcoming tasks
+Daily affirmation
+Quick buttons for journaling and planning
+⚙️ TECH STACK REQUIREMENTS
+Frontend: React + Tailwind CSS
+Backend: Node.js + Express
+Database: MongoDB (or SQLite for demo)
+Authentication: JWT
+Notifications: Browser notifications (optional email)
+Charts: Chart.js or Recharts
+🧩 EXTRA ADVANCED FEATURES (Optional but desired)
+AI therapy chatbot for reflection prompts
+Export mood data as PDF or CSV
+Gamification (points, badges, streak rewards)
+Offline mode (PWA)
+Admin panel for managing content
+🛠️ DEPLOYMENT
+Make the project runnable on Replit
+Include README with setup instructions
+Use environment variables for secrets
+Provide sample data for demo users
+🧑‍🎨 DESIGN PERSONALITY
+The app should feel:
+Calm
+Friendly
+Non-judgmental
+Like a digital therapist + productivity coach
+📌 IMPORTANT UX RULES
+No overwhelming forms
+Use progressive disclosure (show advanced tools only when needed)
+Use micro-interactions and animations for comfort
+Save user progress automatically
+Provide positive feedback messages
+🚀 OUTPUT REQUIRED
+Full working full-stack code
+Clean project structure
+Commented code
+Responsive mobile-first design
+Demo user account
+Instructions to run and deploy
+💬 APP NAME (Placeholder)
+Use a placeholder name like “MindFlow” or “TheraTrack” (name will be changed later).
+✅ END PROMPT
+
+Build this step by step starting with database and authentication, then mood tracker, then dashboard UI.
